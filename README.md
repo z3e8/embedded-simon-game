@@ -11,6 +11,7 @@ The game has a boot animation, random sequence generation, button-timed sound/li
 ## Demo
 
 Video Demo: https://www.youtube.com/watch?v=rrEui6MRfm0
+
 ![Image](image.png) 
 
 ## Tech Stack
